@@ -1,0 +1,23 @@
+# Build output
+build/
+*.o
+*.d
+*.lst
+*.elf
+*.hex
+*.bin
+*.map
+
+# IDE
+.vscode/
+.idea/
+
+# STM32CubeMX
+.mxproject
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Trae rules (optional)
+.trae/
